@@ -1,3 +1,10 @@
+/* @import url(https://fonts.googleapis.com/css2?family=Yuyu+Short&display=swap); */
+
+@font-face {
+ font-family: "Yuyu Short";
+     src: url(Yuyu_Short/YuyuShort-Regular.ttf) format("truetype");
+}
+
 *{
     padding: 0px;
     margin: 0px;
@@ -85,4 +92,10 @@ a[href$=".pdf"]{
 /* Contains logo */
 a[href*="logo"]{
     border:2px solid red;
+}
+p{
+     font-family: "Yuyu Short", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 24px;
 }
