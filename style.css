@@ -1,0 +1,88 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.header-nav{
+    display: inline-block;
+       align-items: center;
+       width: 1000px;
+}
+
+p{
+    display: inline-block;
+ padding: 15px;
+ margin: 20px;
+}
+
+/* existence selector */
+p[class]{
+    color: rgb(198, 70, 158);
+}
+
+/* equality selectors */
+p[class="whale"]{
+    color: blue;
+}
+/* Space-separated Selector [attribute~="value"] */
+p[class~="dog"]{
+    color: green;
+}
+/* 4. Prefix Selector [attribute^="value"] */
+p[attr^="do"]{
+    color: orange;
+}
+p[class^="er"]{
+    color: rgb(195, 105, 105);
+    text-shadow: 2px 2px 0.7 green;
+}
+a[href^="https"]{
+    color:red;
+}
+/* 5. Substring Selector [attribute*="value"] */
+p[attr*="dog"]{
+    color: rgb(173, 41, 173);
+}
+img[src*="logo"]{
+    border:3px solid rgb(40, 55, 190);
+}
+img{
+    height: 200px;
+    width: 200px;
+}
+/* Suffix Selector [attribute$="value"] */
+p[attr$="s"]{
+    color:rgb(42, 165, 155);
+}
+
+/* example */
+/* Has class attribute */
+p[class]{
+    color:red;
+}
+
+/* Exact match */
+p[class="dog"]{
+    background:yellow;
+}
+
+/* Contains the word "dog" */
+p[class~="dog"]{
+    font-size:25px;
+}
+
+/* Starts with https */
+a[href^="https"]{
+    color:green;
+}
+
+/* Ends with .pdf */
+a[href$=".pdf"]{
+    color:blue;
+}
+
+/* Contains logo */
+a[href*="logo"]{
+    border:2px solid red;
+}

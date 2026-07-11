@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attribute Selectors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- /* existence selector */ -->
+   <div class="header-nav">
+     <p class="dog">Dog</p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<p class="cat">Cat</p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<p>Bird</p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<p class="lion">Lion</p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+   </div><hr>
+<!-- equality selectors -->
+ <p class="whale">Dog</p>
+<p class="cat">Cat</p>
+<p class="whale">German Dog</p><hr>
+<!-- Space-separated Selector [attribute~="value"] -->
+ <p class="dog animal">Dog</p>
+
+<p class="cat animal">Cat</p>
+
+<p class="animal">Lion</p>
+
+<p class="dog-cat">Wolf</p><hr>
+<!-- 4. Prefix Selector [attribute^="value"] -->
+<p attr="dog">Dog</p>
+
+<p attr="door">Door</p>
+
+<p attr="cat">Cat</p>
+
+<p attr="dragon">Dragon</p>
+<p class="eraj">ERaj Hussain</p>
+<br>
+<a href="https://google.com">Google</a>
+
+<a href="http://example.com">Example</a>
+<hr>
+<!-- 5. Substring Selector [attribute*="value"] -->
+ <p attr="dog">Dog</p>
+
+<p attr="bulldog">Bulldog</p>
+
+<p attr="hotdog">Hotdog</p>
+
+<p attr="cat">Cat</p><br>
+<img src="company-logo.png">
+
+<img src="flower.png"><hr>
+<!-- Suffix Selector [attribute$="value"] -->
+ <p attr="dogs">Dog</p>
+
+<p attr="bulldogs">Bulldog</p>
+
+<p attr="catdogs">Catdog</p>
+
+<p attr="doggy">Doggy</p><hr>
+<h1>One Complete Example</h1>
+<p class="dog">Dog</p>
+<p class="dog animal">Dog Animal</p>
+<p class="cat">Cat</p>
+
+<a href="https://google.com">Google</a>
+<a href="book.pdf">PDF Book</a>
+<a href="image-logo.png">Logo Image</a>
+</body>
+</html>
